@@ -16,7 +16,7 @@ This Wiki contains the following content:
 
 ## Getting Started
 
-[Getting Started](Getting-Started.md) - A quick list of the most essential Wiki pages about the Self Driving Challenge.
+[Getting Started](Getting Started) - A quick list of the most essential Wiki pages about the Self Driving Challenge.
 
 ## General Information
 
