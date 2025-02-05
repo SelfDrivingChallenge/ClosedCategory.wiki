@@ -3,7 +3,7 @@ The go-kart consists of various components. Apart from the chassis and body, the
 # Setup
 
 Below is a schematic overview of the three main actuators on the kart and the way they're connected to other components.
-::: mermaid
+```mermaid
 graph TD
 NUC{{Intel NUC}}
 USBCan[USB CAN-Adapter]
@@ -72,7 +72,7 @@ USBCan[USB CAN-Adapter]
         SteerSensorECU
     end
 
-:::
+```
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
