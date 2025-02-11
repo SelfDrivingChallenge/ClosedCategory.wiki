@@ -630,8 +630,6 @@ The compound value of bytes 1 and 2 represents the current speed in hectometers 
 
 # Steer
 
-**⚠ Note: the maximum steering value has been updated to reduce the kart's turning radius, please refer to the interfacing section for updated values.**
-
 The steering servo is a servo motor which is connected to the steering wheel. It is an extremely powerful and precise servo motor, which can be controlled to turn the steering wheel to any angle between its minimum and maximum angle. The construction consists of a servo motor and a servo controller.
 
 The steering servo is accompanied by a servo "Leadshine" controller, which in turn is connected to the ECU.
