@@ -4,7 +4,7 @@ This page will guide you through the most important information you need to know
 
 ## Key-information
 
-1. A general document explaining the basics of the Self Driving Challenge is available. See [Self Driving Challenge 2024 - Information Document.pdf](.documents/Self%20Driving%20Challenge%202024%20-%20Information%20document.pdf).
+1. A general document explaining the basics of the Self Driving Challenge is available. See [Self Driving Challenge 2024 - Information Document.pdf](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/.documents/Self%20Driving%20Challenge%202024%20-%20Information%20document.pdf).
 
 ## RDW
 
