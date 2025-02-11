@@ -157,7 +157,7 @@ To allow for remote braking using the remote emergency stop, the brake and its E
 
 The Brake ECU listens for input and sends feedback on the CAN-bus. The CAN-bus is a serial bus which is used to communicate between the ECU and the other components. The ECU is connected to the CAN-bus using a CAN-bus transceiver, and the kart-computer can communicate with the ECU using a CAN-bus interface.
 
-::: mermaid
+```mermaid
 graph TD
 NUC{{Intel NUC}}
 USBCan[USB CAN-Adapter]
@@ -183,7 +183,7 @@ USBCan[USB CAN-Adapter]
         BrakeController -.- BrakeDevice
     end
 
-:::
+```
 
 ## Control
 
@@ -242,7 +242,7 @@ The kart is equipped with three camera's, which are regular USB-Webcams with aut
 Previous editions of the Self Driving Challenge relied solely on one front-mounted camera.
 
 The camera's are connected to the NUC with USB.
-::: mermaid
+```mermaid
 graph TD
 NUC{{Intel NUC}}
 USBCan[USB CAN-Adapter]
@@ -272,7 +272,7 @@ USBCan[USB CAN-Adapter]
         NUC -.- LIDAR
     end
 
-:::
+```
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
@@ -301,7 +301,7 @@ USBCan[USB CAN-Adapter]
 
 The Intel NUC is the main computer of the kart. It is a small computer with a quite powerful CPU, which is used to run the software that controls the kart. The NUC is connected to all the sensors and actuators via the CAN-Bus and USB-ports, as seen in the diagram below.
 
-::: mermaid
+```mermaid
 graph TD
 NUC{{Intel NUC}}
 USBCan[USB CAN-Adapter]
@@ -331,7 +331,7 @@ USBCan[USB CAN-Adapter]
         NUC -.- LIDAR
     end
 
-:::
+```
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
@@ -376,7 +376,7 @@ RPLIDAR A1 is a low cost 360° 2D laser scanner (LIDAR) solution developed by SL
 As you can see in the picture above, the LiDAR casts rays which bounce off objects in the environment. The LiDAR then measures the time it takes for the rays to bounce back to the LiDAR. This time is used to calculate the distance to the object. The LiDAR then repeats this process for every angle, and thus creates a 360° scan of the environment.
 
 The LiDAR is connected to the NUC with USB.
-::: mermaid
+``` mermaid
 graph TD
 NUC{{Intel NUC}}
 USBCan[USB CAN-Adapter]
@@ -406,7 +406,7 @@ USBCan[USB CAN-Adapter]
         NUC -.- LIDAR
     end
 
-:::
+```
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
@@ -458,7 +458,7 @@ The kart is also equipped with a [speed sensor](./Speed-Sensor.md) which is conn
 
 The Motor ECU listens for input and sends feedback on the CAN-bus. The CAN-bus is a serial bus which is used to communicate between the ECU and the other components. The ECU is connected to the CAN-bus using a CAN-bus transceiver, and the kart-computer can communicate with the ECU using a CAN-bus interface.
 
-::: mermaid
+```mermaid
 graph TD
 NUC{{Intel NUC}}
 USBCan[USB CAN-Adapter]
@@ -487,7 +487,7 @@ USBCan[USB CAN-Adapter]
         SpeedSensorECU -.- SpeedSensor
     end
 
-:::
+```
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
@@ -559,7 +559,7 @@ The speed sensor is a quadrature speed sensor. Which uses the Hall-effect to det
 
 The Speed Sensor ECU measures the interval between detected bolts, and based on the wheel size converts this data into a speed in hectometers per hour. It then broadcasts this value over the CAN-bus. The CAN-bus is a serial bus which is used to communicate between the ECU and the other components. The ECU is connected to the CAN-bus using a CAN-bus transceiver, and the kart-computer can communicate with the ECU using a CAN-bus interface.
 
-::: mermaid
+```mermaid
 graph TD
 NUC{{Intel NUC}}
 USBCan[USB CAN-Adapter]
@@ -588,7 +588,7 @@ USBCan[USB CAN-Adapter]
         SpeedSensorECU -.- SpeedSensor
     end
 
-:::
+```
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
@@ -627,7 +627,7 @@ The steering servo is accompanied by a servo "Leadshine" controller, which in tu
 
 Furthermore, the steering shaft is connected to a steering sensor, which is connected to the CAN-bus. The steering sensor (with integrated ECU) measures the angle of the steering wheel.
 
-::: mermaid
+```mermaid
 graph TD
 NUC{{Intel NUC}}
 USBCan[USB CAN-Adapter]
@@ -655,7 +655,7 @@ USBCan[USB CAN-Adapter]
         SteerSensorECU
     end
 
-:::
+```
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
