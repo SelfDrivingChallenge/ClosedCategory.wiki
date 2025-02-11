@@ -2,6 +2,6 @@ Ginnie Renz, former participant of the Self Driving Challenge and former intern 
 
 See the files below for the full document in presentation and paper format.
 
-**📃 [Idea Box for participants of the Self Driving Challenge - Presentation](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Development/.documents/Idea%20Box%20for%20Self-Driving%20Challenge%20Participants%20-%20presentation%20format.pdf)**
+**📃 [Idea Box for participants of the Self Driving Challenge - Presentation](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Idea-Box/.documents/Idea%20Box%20for%20Self-Driving%20Challenge%20Participants%20-%20presentation%20format.pdf)**
 
-**📃 [Idea Box for participants of the Self Driving Challenge - Paper](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Development/.documents/Idea%20Box%20for%20Self-Driving%20Challenge%20Participants.pdf)**
+**📃 [Idea Box for participants of the Self Driving Challenge - Paper](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Idea-Box/.documents/Idea%20Box%20for%20Self-Driving%20Challenge%20Participants.pdf)**
