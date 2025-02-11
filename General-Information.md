@@ -1,7 +1,5 @@
 ![SDC Logo](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/.images/Logo-1.5.1.png)
 
-For general information about the Self Driving Challenge, also see the [General Information Document](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/.documents/Self%20Driving%20Challenge%202024%20-%20Information%20document.pdf).
-
 # About
 
 **With the Self Driving Challenge (SDC), the RDW is offering young talent the opportunity to further develop their skills in the field of smart mobility. This is a unique project in which student teams compete with each other by driving their autonomous vehicle trough a set of challenges on a track that represent real-world driving scenario's.**
