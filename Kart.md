@@ -84,25 +84,25 @@ An Intel NUC is the brain of the kart. This computer, running Linux Ubuntu, is c
 
 ### Motor
 
-The kart is equipped with a 3.5 kW electric motor. See the '[Motor](Kart/Motor)' and the '[Speed Sensor](Kart/Speed-Sensor)' pages for more information.
+The kart is equipped with a 3.5 kW electric motor. See the '[Motor](Kart#Motor)' and the '[Speed Sensor](Kart#Speed-Sensor)' pages for more information.
 
 ### Braking
 
-The kart is equipped with a linear actuator for braking. See the '[Braking](Kart/Brake)' page for more information.
+The kart is equipped with a linear actuator for braking. See the '[Braking](Kart#Brake)' page for more information.
 
 ### Steering
 
-The kart is equipped with a servo motor for steering. See the '[Steering](Kart/Steer)' page for more information.
+The kart is equipped with a servo motor for steering. See the '[Steering](Kart#Steer)' page for more information.
 
 ## Sensors
 
 ### Cameras
 
-The kart is equipped with three cameras, facing forward, to the left and to the right. See the '[Cameras](Kart/Cameras)' page for more information.
+The kart is equipped with three cameras, facing forward, to the left and to the right. See the '[Cameras](Kart#Cameras)' page for more information.
 
 ### LiDAR
 
-The kart is equipped with a LiDAR sensor, which is used to measure the distance to objects around the kart. See the '[LiDAR](Kart/LiDAR)' page for more information.
+The kart is equipped with a LiDAR sensor, which is used to measure the distance to objects around the kart. See the '[LiDAR](Kart#LiDAR)' page for more information.
 
 # Manual control
 
@@ -119,7 +119,7 @@ To start the kart, there is a simple start-up sequence which needs to be followe
 1. Connect the left and right battery modules using the plastic connectors (blue and yellow).
 2. Pull or turn the red switch on the back of the kart to the "on" position.
 3. Start repeatedly pressing the "mode 1" button on the speed controller, until you hear a total of two clicks. (These are [contactors](https://en.wikipedia.org/wiki/Contactor) closing.)
-4. Verify if the [Steering Servo Motor Driver](Kart/Steer) does not show 'ERR' on the display. If this happens, press the stop switch and then continue from step 2.
+4. Verify if the [Steering Servo Motor Driver](Kart#Steer) does not show 'ERR' on the display. If this happens, press the stop switch and then continue from step 2.
 
 The kart should now be 'on' and idle. You can now send CAN messages to the kart from your NUC to control it.
 
@@ -145,15 +145,17 @@ _You may need to hold some buttons pressed for a short while._
 
 ------------------------------
 
+# Brake
+
 The brake actuator is a linear actuator which is connected to the brake line, replacing the brake pedal.
 
 The brake controller is a proportional controller, which means that it can be controlled to apply any amount of brake between 0 and 100% of its defined maximum extension length.
 
-# Emergency braking
+## Emergency braking
 
 To allow for remote braking using the remote emergency stop, the brake and its ECU are powered from the same power circuit as the computer, rather than from the driveline power circuit. The brake ECU has been programmed to fully extend when it does not detect the presence of the steering angle sensor. This means that when the Computer / brake power circuit is turned on and the driveline power turned off, the kart will automatically engage the brake.
 
-# Interfacing
+## Interfacing
 
 The Brake ECU listens for input and sends feedback on the CAN-bus. The CAN-bus is a serial bus which is used to communicate between the ECU and the other components. The ECU is connected to the CAN-bus using a CAN-bus transceiver, and the kart-computer can communicate with the ECU using a CAN-bus interface.
 
@@ -215,15 +217,15 @@ The direction is binary (0 = retract, 1 = extend).
 The speed indicates the rate of retraction / extension.
 Error indicates that the potentiometer has an abnormal value (0). If error is 1, the brake won't move.
 
-# Properties
+## Properties
 
-## Pictures
+### Pictures
 
 | Brake Actuator                                  | Brake Disc                              | Brake Actuator Label                                  |
 | ----------------------------------------------- | --------------------------------------- | ----------------------------------------------------- |
 | ![Brake Actuator](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Brake-Actuator-3.jpg) | ![Brake Disc](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Brake-Disc-1.jpg) | ![Brake Actuator Label](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Brake-Actuator-2.jpg) |
 
-## Specifications
+### Specifications
 
 | Brand       | SKF                           |
 | ----------- | ----------------------------- |
@@ -236,6 +238,7 @@ Error indicates that the potentiometer has an abnormal value (0). If error is 1,
 
 ------------------------------
 
+# Camera
 
 The kart is equipped with three camera's, which are regular USB-Webcams with autofocus and a Full-HD resolution at 60 frames per second. At least one camera is front-mounted. The camera's are connected to the NUC via USB, and can be used for image processing and object detection.
 
@@ -276,15 +279,15 @@ USBCan[USB CAN-Adapter]
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
-# Properties
+## Properties
 
-## Pictures
+### Pictures
 
 | Logitech StreamCam              | Triple Camera Setup on Kart               |
 | ------------------------------- | ----------------------------------------- |
 | ![Camera](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Webcam-1.jpg) | ![Camera Setup](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Camera-Setup.jpg) |
 
-## Camera specifications
+### Camera specifications
 
 | Brand        | Logitech         |
 | ------------ | ---------------- |
@@ -298,6 +301,8 @@ USBCan[USB CAN-Adapter]
 | Connection   | USB-C 3.1        |
 
 ------------------------------
+
+# Computer
 
 The Intel NUC is the main computer of the kart. It is a small computer with a quite powerful CPU, which is used to run the software that controls the kart. The NUC is connected to all the sensors and actuators via the CAN-Bus and USB-ports, as seen in the diagram below.
 
@@ -335,15 +340,15 @@ USBCan[USB CAN-Adapter]
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
-# Properties
+## Properties
 
-## Pictures
+### Pictures
 
 | Intel NUC (front)               | Intel NUC (back)                |
 | ------------------------------- | ------------------------------- |
 | ![Intel NUC](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/NUC-2.jpg) | ![Intel NUC](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/NUC-3.jpg) |
 
-## NUC specifications
+### NUC specifications
 
 | Brand                | Intel                                                       |
 | -------------------- | ----------------------------------------------------------- |
@@ -354,7 +359,7 @@ USBCan[USB CAN-Adapter]
 | Input voltage        | 19 V                                                        |
 | Thermal Design Power | 40 Watt                                                     |
 
-## NUC connections
+### NUC connections
 
 | Brand              | Intel           |
 | ------------------ | --------------- |
@@ -368,6 +373,8 @@ USBCan[USB CAN-Adapter]
 
 
 ------------------------------
+
+# LiDAR
 
 RPLIDAR A1 is a low cost 360° 2D laser scanner (LIDAR) solution developed by SLAMTEC. The system can perform 360° scan within a range of 6 meter. The produced 2D point cloud data can be used in mapping, localization and object/environment modeling. RPLIDAR A1’s scanning frequency reached 5.5 hz when sampling 360 points each round. And it can be configured up to 10 hz maximum. RPLIDAR A1 is basically a laser triangulation measurement system.
 
@@ -420,15 +427,15 @@ The LiDAR is connected to the NUC with USB, using serial port (UART) communicati
 
 The datasheet of the RPLIDAR A1M8 contains an excellent introduction to the LiDAR and its specifications. To get started with controlling and reading data from the LiDAR, see the pdf file **📃 [rplidar-a1m8-datasheet-1.pdf](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/rplidar-a1m8-datasheet-1.pdf)**.
 
-# Specifications
+## Specifications
 
-## Pictures
+### Pictures
 
 | LiDAR Module                       | LiDAR Module mounted on kart (side view)             | LiDAR Module mounted on kart (front view)            |
 | ---------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- |
 | ![LiDAR Module](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR.jpg) | ![LiDAR Module mounted on kart](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR-2.jpg) | ![LiDAR Module mounted on kart](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR-3.jpg) |
 
-## LiDAR specifications
+### LiDAR specifications
 
 | Brand            | SLAMTEC                       |
 | ---------------- | ----------------------------- |
@@ -444,6 +451,8 @@ The datasheet of the RPLIDAR A1M8 contains an excellent introduction to the LiDA
 
 ------------------------------
 
+# Motor
+
 The electric motor is a 48V DC motor with a peak output of 3.5 kW or 4.7 horsepower. It is controlled by an integrated motor controller, which in turn is connected to the ECU.
 
 The electric motor controller is a continuous-speed controller, which means that it can be controlled to run at any speed between 0 and 100% of its maximum speed, and it will adjust its output power accordingly to reach the given speed. The kart is equipped with a little remote control which can be used to set the maximum speed.
@@ -454,7 +463,7 @@ Because the brake will automatically engage when the steering angle sensor is no
 
 The kart is also equipped with a [speed sensor](./Speed-Sensor.md) which is connected to the CAN-bus. The speed sensor measures the actual speed of the kart.
 
-# Interfacing
+## Interfacing
 
 The Motor ECU listens for input and sends feedback on the CAN-bus. The CAN-bus is a serial bus which is used to communicate between the ECU and the other components. The ECU is connected to the CAN-bus using a CAN-bus transceiver, and the kart-computer can communicate with the ECU using a CAN-bus interface.
 
@@ -491,7 +500,7 @@ USBCan[USB CAN-Adapter]
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
-## Control
+### Control
 
 The [CAN-message](https://en.wikipedia.org/wiki/CAN_bus#Base_frame_format) used to control the motor output is structured as follows:
 | **Packet-part:** | ID | DLC | Byte 1 | Byte 2 | Byte 3 | Byte 4 | Byte 5 | Byte 6 | Byte 7 | Byte 8 |
@@ -504,7 +513,7 @@ The [CAN-message](https://en.wikipedia.org/wiki/CAN_bus#Base_frame_format) used 
 The throttle value (byte 1) can be any value between 0 and 100, and represents the percentage of the maximum speed.
 The gear value (byte 3) can be 0 (neutral), 1 (forwards) or 2 (reverse). If this byte has an invalid value (>= 3), the entire message will be ignored.
 
-## Feedback
+### Feedback
 
 The [CAN-message](https://en.wikipedia.org/wiki/CAN_bus#Base_frame_format) used to receive feedback from the motor is structured as follows:
 | **Packet-part:** | ID | DLC | Byte 1 | Byte 2 | Byte 3 | Byte 4 | Byte 5 | Byte 6 | Byte 7 | Byte 8 |
@@ -521,17 +530,17 @@ Idle is a boolean indicating that the ECU has put the motor in neutral because n
 
 Furthermore, the kart is equipped with a [speed sensor](./Speed-Sensor.md) which is connected to the CAN-bus. The speed sensor measures the actual speed of the kart.
 
-# Properties
+## Properties
 
 A list of properties of the motor setup can be found below.
 
-## Pictures
+### Pictures
 
 | Electric Motor                                  | Electric Motor Label                            | Electric Motor                                  |
 | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
 | ![Electric Motor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Electric-Motor-4.jpg) | ![Electric Motor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Electric-Motor-3.jpg) | ![Electric Motor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Electric-Motor-2.jpg) |
 
-## Speed modi
+### Speed modi
 
 The following speed modes are available:
 
@@ -540,7 +549,7 @@ The following speed modes are available:
 - Mode 3: Maximum approximately 30 km/h
 - Mode 4: Maximum approximately 60 km/h
 
-## Specifications
+### Specifications
 
 | Brand       | Best Motor           |
 | ----------- | -------------------- |
@@ -553,9 +562,11 @@ The following speed modes are available:
 
 ------------------------------
 
+# Speed-sensor
+
 The speed sensor is a quadrature speed sensor. Which uses the Hall-effect to detect six bolts mounted on the rear axle of the kart. The sensor can detect movement at a minimum rate of 3Hz, which equates to approximately 1.5km/h on the kart.
 
-# Interfacing
+## Interfacing
 
 The Speed Sensor ECU measures the interval between detected bolts, and based on the wheel size converts this data into a speed in hectometers per hour. It then broadcasts this value over the CAN-bus. The CAN-bus is a serial bus which is used to communicate between the ECU and the other components. The ECU is connected to the CAN-bus using a CAN-bus transceiver, and the kart-computer can communicate with the ECU using a CAN-bus interface.
 
@@ -592,7 +603,7 @@ USBCan[USB CAN-Adapter]
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
-## CAN Message
+### CAN Message
 
 The [CAN-message](https://en.wikipedia.org/wiki/CAN_bus#Base_frame_format) used to broadcast the current speed is structured as follows:
 | **Packet-part:** | ID | DLC | Byte 1 | Byte 2 | Byte 3 | Byte 4 | Byte 5 | Byte 6 | Byte 7 | Byte 8 |
@@ -604,9 +615,9 @@ The [CAN-message](https://en.wikipedia.org/wiki/CAN_bus#Base_frame_format) used 
 
 The compound value of bytes 1 and 2 represents the current speed in hectometers per hour.
 
-# Properties
+## Properties
 
-## Specifications
+### Specifications
 
 | Brand     | Honeywell        |
 | --------- | ---------------- |
@@ -617,7 +628,7 @@ The compound value of bytes 1 and 2 represents the current speed in hectometers 
 
 ------------------------------
 
-
+# Steer
 
 **⚠ Note: the maximum steering value has been updated to reduce the kart's turning radius, please refer to the interfacing section for updated values.**
 
@@ -659,13 +670,13 @@ USBCan[USB CAN-Adapter]
 
 > A solid line depicts the CAN-bus where a dotted line depicts other connections and protocols.
 
-# Interfacing
+## Interfacing
 
-## Control
+### Control
 
 The [CAN-messages](https://en.wikipedia.org/wiki/CAN_bus#Base_frame_format) used to control the steering output are structured as follows:
 
-### Steer to desired angle
+#### Steer to desired angle
 
 | **Packet-part:** |         ID |              DLC |        Byte 1         |        Byte 2         |        Byte 3         |        Byte 4         |
 | ---------------: | ---------: | ---------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
@@ -677,7 +688,7 @@ The [CAN-messages](https://en.wikipedia.org/wiki/CAN_bus#Base_frame_format) used
 The little-endian 4-byte float should be a value between `-1.25f` and `1.25f` indicating how to steer (`-1.25f` = maximally steer left, `1.25f` = maximally steer right). The maximum steering value was originally set to 1.0f, this was increased to reduce the turning radius to 5.75 meters without affecting legacy code and recordings.
 **⚠ Note: The steering angle in this message should be little-endian.** For example: the float `0.5` would be stored as `[0x00, 0x00, 0x00, 0x3f]`. 1.0 Would be `[0x00, 0x00, 0x80, 0x3f]`. _A useful tool to visualize this can be found [here](https://www.h-schmidt.net/FloatConverter/IEEE754.html)._
 
-### Steer to desired angle with given speed
+#### Steer to desired angle with given speed
 
 | **Packet-part:** |         ID |              DLC |        Byte 1         |        Byte 2         |        Byte 3         |        Byte 4         |        Byte 5        |        Byte 6        |        Byte 7        |        Byte 8        |
 | ---------------: | ---------: | ---------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :------------------: | :------------------: | :------------------: | :------------------: |
@@ -692,11 +703,11 @@ The little-endian 4-byte float should be a value between `-1.25f` and `1.25f` in
 The big-endian 4-byte unsigned integer indicates the steering speed (in steps per second, `1388.9` steps should be approximateley equal to one degree of rotation) and is optional. When 0 is passed, the default speed (`50,000`) will be used.
 **⚠ Note: The steering speed in this message should be big-endian.** For example: the integer 295 would be stored as `[0x00, 0x00, 0x01, 0x27]`.
 
-## Feedback
+### Feedback
 
 The [CAN-messages](https://en.wikipedia.org/wiki/CAN_bus#Base_frame_format) used to get feedback and get output from the steering sensor are structured as follows:
 
-### Steering sensor
+#### Steering sensor
 
 | **Packet-part:** |         ID |              DLC |        Byte 1         |        Byte 2         | Byte 3 | Byte 4 | Byte 5 | Byte 6 | Byte 7 | Byte 8 |
 | ---------------: | ---------: | ---------------: | :-------------------: | :-------------------: | :----: | :----: | :----: | :----: | :----: | :----: |
@@ -707,7 +718,7 @@ The [CAN-messages](https://en.wikipedia.org/wiki/CAN_bus#Base_frame_format) used
 
 The steer angle sensed by the steering sensor is a big-endian two byte signed short. For example, `[0xFF, 0xFC]` equals a value of `-4`.
 
-### Steering ECU
+#### Steering ECU
 
 | **Packet-part:** |         ID |              DLC |          Byte 1           |          Byte 2           |        Byte 3         |        Byte 4         |                  Byte 5                   |            Byte 6             | Byte 7 | Byte 8 |
 | ---------------: | ---------: | ---------------: | :-----------------------: | :-----------------------: | :-------------------: | :-------------------: | :---------------------------------------: | :---------------------------: | :----: | :----: |
@@ -724,17 +735,17 @@ The error boolean indicates that the ECU has entered the failsafe state. This ca
 1. The ECU hasn't received any CAN-messages from the steering sensor for at least `0.2` seconds.
 2. The steering angle is outside of the acceptable range (`-800` to `800`).
 
-# Properties
+## Properties
 
-## Pictures
+### Pictures
 
 | Servo Motor Controller/Driver                   | Servo Motor                                     | Steering Sensor                                 |
 | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
 | ![Steering Servo](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Steering-Servo-3.jpg) | ![Steering Servo](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Steering-Servo-4.jpg) | ![Steering Sensor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Steering-Sensor.jpg) |
 
-## Specifications
+### Specifications
 
-### Servo Controller
+#### Servo Controller
 
 | Brand           | Leadshine       |
 | --------------- | --------------- |
@@ -745,7 +756,7 @@ The error boolean indicates that the ECU has entered the failsafe state. This ca
 | Rated Current   | 10 Ampere       |
 | Max. Current    | 30 Ampere       |
 
-### Servo Motor
+#### Servo Motor
 
 | Brand         | Leadshine        |
 | ------------- | ---------------- |
@@ -760,7 +771,7 @@ The error boolean indicates that the ECU has entered the failsafe state. This ca
 
 _Fun fact: The steering servo is so powerful that it can easily bend and break the rigid steel frame of the kart and bones of people playing unsafe with the kart._
 
-## Technical Details
+### Technical Details
 
 Below is a schematic overview of the steering servo and various detailed specifications. _This page is also available in 📃 [pdf format](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/ACM604V48-T-2500.pdf)._
 
@@ -771,6 +782,8 @@ Below is a schematic overview of the steering servo and various detailed specifi
 - **A detailed user manual for the ELD5 driver and motor combination is available in 📃 [ELD5-User-Manual.pdf](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/ELD5-User-Manual.pdf).**
 
 -------------------------------
+
+# Emergency Stop
 
 For every kart, there is an emergency stop button pair. These devices allow the kart to be shut down remotely, should that be necessary. This is especially useful when the kart is not responding to control anymore or is about to collide with an obstacle.
 
