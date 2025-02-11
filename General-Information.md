@@ -1,6 +1,6 @@
-![SDC Logo](.images/Logo-1.5.1.png)
+![SDC Logo](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/.images/Logo-1.5.1.png)
 
-For general information about the Self Driving Challenge, also see the [General Information Document](./.documents/Self%20Driving%20Challenge%202024%20-%20Information%20document.pdf).
+For general information about the Self Driving Challenge, also see the [General Information Document](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/.documents/Self%20Driving%20Challenge%202024%20-%20Information%20document.pdf).
 
 # About
 
@@ -16,7 +16,13 @@ The challenge will be set-out on the RDW Test Centre in Lelystad (TCL). Starting
 
 Teams will be able to participate in either a 'closed category' or an 'open category'. The RDW will provide the kick-off, webinars, technical information, testing-days and the final race event. The educational institutions are responsible for the necessary resources, supervision and guidance for their participating teams.
 
-![Track Layout](./Challenge/.images/SDC24%20Challenge%20Setup.png)
+![Track Layout](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Challenge/.images/SDC24%20Challenge%20Setup.png)
+
+## Edition 2024
+
+The video below features an impression of the SDC 2023 final race.
+
+[![Self Driving Challenge 2024 - Aftermovie](https://img.youtube.com/vi/JoP74-HDDTk/0.jpg)](https://www.youtube.com/watch?v=JoP74-HDDTk)
 
 ## Edition 2023
 
