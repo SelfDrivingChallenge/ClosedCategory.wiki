@@ -418,7 +418,7 @@ The LiDAR is connected to the NUC with USB, using serial port (UART) communicati
 
 ## Datasheet
 
-The datasheet of the RPLIDAR A1M8 contains an excellent introduction to the LiDAR and its specifications. To get started with controlling and reading data from the LiDAR, see the pdf file **📃 [rplidar-a1m8-datasheet-1.pdf](.documents/rplidar-a1m8-datasheet-1.pdf)**.
+The datasheet of the RPLIDAR A1M8 contains an excellent introduction to the LiDAR and its specifications. To get started with controlling and reading data from the LiDAR, see the pdf file **📃 [rplidar-a1m8-datasheet-1.pdf](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/rplidar-a1m8-datasheet-1.pdf)**.
 
 # Specifications
 
@@ -762,13 +762,13 @@ _Fun fact: The steering servo is so powerful that it can easily bend and break t
 
 ## Technical Details
 
-Below is a schematic overview of the steering servo and various detailed specifications. _This page is also available in 📃 [pdf format](.documents/ACM604V48-T-2500.pdf)._
+Below is a schematic overview of the steering servo and various detailed specifications. _This page is also available in 📃 [pdf format](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/ACM604V48-T-2500.pdf)._
 
-![Documentation](.documents/ACM604V48-T-2500.png)
+![Documentation](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/ACM604V48-T-2500.png)
 
-- **The specifications of the ELD5-400 V2.0 servo controller are available in 📃 [ELD5-400-Specifications.pdf](.documents/ELD5-400-Specifications.pdf).**
+- **The specifications of the ELD5-400 V2.0 servo controller are available in 📃 [ELD5-400-Specifications.pdf](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/ELD5-400-Specifications.pdf).**
 
-- **A detailed user manual for the ELD5 driver and motor combination is available in 📃 [ELD5-User-Manual.pdf](.documents/ELD5-User-Manual.pdf).**
+- **A detailed user manual for the ELD5 driver and motor combination is available in 📃 [ELD5-User-Manual.pdf](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/ELD5-User-Manual.pdf).**
 
 -------------------------------
 
