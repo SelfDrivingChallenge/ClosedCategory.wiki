@@ -3,6 +3,7 @@ The go-kart consists of various components. Apart from the chassis and body, the
 # Setup
 
 Below is a schematic overview of the three main actuators on the kart and the way they're connected to other components.
+
 ```mermaid
 graph TD
 NUC{{Intel NUC}}
@@ -141,9 +142,7 @@ _You may need to hold some buttons pressed for a short while._
 | X-button                   | Binary | Set "gear" to reverse                                                                                                                                                                                                      |
 | Y-button                   | Binary | Set "gear" to neutral                                                                                                                                                                                                      |
 
-
-
-------------------------------
+---
 
 # Brake
 
@@ -221,9 +220,9 @@ Error indicates that the potentiometer has an abnormal value (0). If error is 1,
 
 ### Pictures
 
-| Brake Actuator                                  | Brake Disc                              | Brake Actuator Label                                  |
-| ----------------------------------------------- | --------------------------------------- | ----------------------------------------------------- |
-| ![Brake Actuator](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Brake-Actuator-3.jpg) | ![Brake Disc](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Brake-Disc-1.jpg) | ![Brake Actuator Label](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Brake-Actuator-2.jpg) |
+| Brake Actuator                                                                                                                  | Brake Disc                                                                                                              | Brake Actuator Label                                                                                                                  |
+| ------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| ![Brake Actuator](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Brake-Actuator-3.jpg) | ![Brake Disc](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Brake-Disc-1.jpg) | ![Brake Actuator Label](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Brake-Actuator-2.jpg) |
 
 ### Specifications
 
@@ -235,8 +234,7 @@ Error indicates that the potentiometer has an abnormal value (0). If error is 1,
 | Rated Load  | 240 Newton                    |
 | Rated Power | 4.0A Max.                     |
 
-
-------------------------------
+---
 
 # Camera
 
@@ -245,6 +243,7 @@ The kart is equipped with three camera's, which are regular USB-Webcams with aut
 Previous editions of the Self Driving Challenge relied solely on one front-mounted camera.
 
 The camera's are connected to the NUC with USB.
+
 ```mermaid
 graph TD
 NUC{{Intel NUC}}
@@ -283,9 +282,9 @@ USBCan[USB CAN-Adapter]
 
 ### Pictures
 
-| Logitech StreamCam              | Triple Camera Setup on Kart               |
-| ------------------------------- | ----------------------------------------- |
-| ![Camera](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Webcam-1.jpg) | ![Camera Setup](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Camera-Setup.jpg) |
+| Logitech StreamCam                                                                                              | Triple Camera Setup on Kart                                                                                               |
+| --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| ![Camera](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Webcam-1.jpg) | ![Camera Setup](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Camera-Setup.jpg) |
 
 ### Camera specifications
 
@@ -300,7 +299,7 @@ USBCan[USB CAN-Adapter]
 | Focal Length | 3.6 mm           |
 | Connection   | USB-C 3.1        |
 
-------------------------------
+---
 
 # Computer
 
@@ -344,9 +343,9 @@ USBCan[USB CAN-Adapter]
 
 ### Pictures
 
-| Intel NUC (front)               | Intel NUC (back)                |
-| ------------------------------- | ------------------------------- |
-| ![Intel NUC](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/NUC-2.jpg) | ![Intel NUC](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/NUC-3.jpg) |
+| Intel NUC (front)                                                                                               | Intel NUC (back)                                                                                                |
+| --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| ![Intel NUC](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/NUC-2.jpg) | ![Intel NUC](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/NUC-3.jpg) |
 
 ### NUC specifications
 
@@ -371,19 +370,19 @@ USBCan[USB CAN-Adapter]
 | DC Port            | 1               |
 | 3.5mm Audio in/out | 1               |
 
-
-------------------------------
+---
 
 # LiDAR
 
 RPLIDAR A1 is a low cost 360° 2D laser scanner (LIDAR) solution developed by SLAMTEC. The system can perform 360° scan within a range of 6 meter. The produced 2D point cloud data can be used in mapping, localization and object/environment modeling. RPLIDAR A1’s scanning frequency reached 5.5 hz when sampling 360 points each round. And it can be configured up to 10 hz maximum. RPLIDAR A1 is basically a laser triangulation measurement system.
 
-![LiDAR Visualisation](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR-4.jpg)
+![LiDAR Visualisation](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/LiDAR-4.jpg)
 
 As you can see in the picture above, the LiDAR casts rays which bounce off objects in the environment. The LiDAR then measures the time it takes for the rays to bounce back to the LiDAR. This time is used to calculate the distance to the object. The LiDAR then repeats this process for every angle, and thus creates a 360° scan of the environment.
 
 The LiDAR is connected to the NUC with USB.
-``` mermaid
+
+```mermaid
 graph TD
 NUC{{Intel NUC}}
 USBCan[USB CAN-Adapter]
@@ -425,15 +424,15 @@ The LiDAR is connected to the NUC with USB, using serial port (UART) communicati
 
 ## Datasheet
 
-The datasheet of the RPLIDAR A1M8 contains an excellent introduction to the LiDAR and its specifications. To get started with controlling and reading data from the LiDAR, see the pdf file **📃 [rplidar-a1m8-datasheet-1.pdf](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/rplidar-a1m8-datasheet-1.pdf)**.
+The datasheet of the RPLIDAR A1M8 contains an excellent introduction to the LiDAR and its specifications. To get started with controlling and reading data from the LiDAR, see the pdf file **📃 [rplidar-a1m8-datasheet-1.pdf](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.documents/rplidar-a1m8-datasheet-1.pdf)**.
 
 ## Specifications
 
 ### Pictures
 
-| LiDAR Module                       | LiDAR Module mounted on kart (side view)             | LiDAR Module mounted on kart (front view)            |
-| ---------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- |
-| ![LiDAR Module](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR.jpg) | ![LiDAR Module mounted on kart](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR-2.jpg) | ![LiDAR Module mounted on kart](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR-3.jpg) |
+| LiDAR Module                                                                                                       | LiDAR Module mounted on kart (side view)                                                                                             | LiDAR Module mounted on kart (front view)                                                                                            |
+| ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| ![LiDAR Module](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/LiDAR.jpg) | ![LiDAR Module mounted on kart](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/LiDAR-2.jpg) | ![LiDAR Module mounted on kart](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/LiDAR-3.jpg) |
 
 ### LiDAR specifications
 
@@ -448,8 +447,7 @@ The datasheet of the RPLIDAR A1M8 contains an excellent introduction to the LiDA
 | Laser power      | 0.5 mW                        |
 | Pulse length     | 110 µs                        |
 
-
-------------------------------
+---
 
 # Motor
 
@@ -536,9 +534,9 @@ A list of properties of the motor setup can be found below.
 
 ### Pictures
 
-| Electric Motor                                  | Electric Motor Label                            | Electric Motor                                  |
-| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
-| ![Electric Motor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Electric-Motor-4.jpg) | ![Electric Motor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Electric-Motor-3.jpg) | ![Electric Motor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Electric-Motor-2.jpg) |
+| Electric Motor                                                                                                                  | Electric Motor Label                                                                                                            | Electric Motor                                                                                                                  |
+| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| ![Electric Motor](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Electric-Motor-4.jpg) | ![Electric Motor](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Electric-Motor-3.jpg) | ![Electric Motor](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Electric-Motor-2.jpg) |
 
 ### Speed modi
 
@@ -559,8 +557,7 @@ The following speed modes are available:
 | Current     | 110 Ampere           |
 | RPM         | 3000                 |
 
-
-------------------------------
+---
 
 # Speed-sensor
 
@@ -625,8 +622,7 @@ The compound value of bytes 1 and 2 represents the current speed in hectometers 
 | Input     | 4.5 - 26 Volt DC |
 | Frequency | 3 Hz - 20 kHz    |
 
-
-------------------------------
+---
 
 # Steer
 
@@ -737,9 +733,9 @@ The error boolean indicates that the ECU has entered the failsafe state. This ca
 
 ### Pictures
 
-| Servo Motor Controller/Driver                   | Servo Motor                                     | Steering Sensor                                 |
-| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
-| ![Steering Servo](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Steering-Servo-3.jpg) | ![Steering Servo](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Steering-Servo-4.jpg) | ![Steering Sensor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Steering-Sensor.jpg) |
+| Servo Motor Controller/Driver                                                                                                   | Servo Motor                                                                                                                     | Steering Sensor                                                                                                                 |
+| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| ![Steering Servo](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Steering-Servo-3.jpg) | ![Steering Servo](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Steering-Servo-4.jpg) | ![Steering Sensor](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Steering-Sensor.jpg) |
 
 ### Specifications
 
@@ -771,15 +767,15 @@ _Fun fact: The steering servo is so powerful that it can easily bend and break t
 
 ### Technical Details
 
-Below is a schematic overview of the steering servo and various detailed specifications. _This page is also available in 📃 [pdf format](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/ACM604V48-T-2500.pdf)._
+Below is a schematic overview of the steering servo and various detailed specifications. _This page is also available in 📃 [pdf format](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.documents/ACM604V48-T-2500.pdf)._
 
-![Documentation](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/ACM604V48-T-2500.png)
+![Documentation](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.documents/ACM604V48-T-2500.png)
 
-- **The specifications of the ELD5-400 V2.0 servo controller are available in 📃 [ELD5-400-Specifications.pdf](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/ELD5-400-Specifications.pdf).**
+- **The specifications of the ELD5-400 V2.0 servo controller are available in 📃 [ELD5-400-Specifications.pdf](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.documents/ELD5-400-Specifications.pdf).**
 
-- **A detailed user manual for the ELD5 driver and motor combination is available in 📃 [ELD5-User-Manual.pdf](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.documents/ELD5-User-Manual.pdf).**
+- **A detailed user manual for the ELD5 driver and motor combination is available in 📃 [ELD5-User-Manual.pdf](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.documents/ELD5-User-Manual.pdf).**
 
--------------------------------
+---
 
 # Emergency Stop
 
@@ -853,9 +849,9 @@ The 4 DIP-switches allow for a maximum of 16 different configurations. The first
 
 ## Pictures
 
-| Emergency Stop Button               |
-| ----------------------------------- |
-| ![Buttons](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Stop-Button.jpg) |
+| Emergency Stop Button                                                                                               |
+| ------------------------------------------------------------------------------------------------------------------- |
+| ![Buttons](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Stop-Button.jpg) |
 
 ## Camera specifications
 

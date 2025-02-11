@@ -1,4 +1,4 @@
-![SDC Logo](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/.images/Logo-1.5.1.png)
+![SDC Logo](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/.images/Logo-1.5.1.png)
 
 # Wiki
 
@@ -31,4 +31,4 @@ This Wiki contains the following content:
 
 ---
 
-![Kart in Assen](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/.images/HighRes_2022-06-10_SDC_0084.jpeg)
+![Kart in Assen](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/.images/HighRes_2022-06-10_SDC_0084.jpeg)
