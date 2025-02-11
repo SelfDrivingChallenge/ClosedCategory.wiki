@@ -14,20 +14,20 @@ This Wiki contains the following content:
 
 ## Kart
 
-[Kart](../Kart) - Overview of and general information about the electric kart.
+[Kart](Kart) - Overview of and general information about the electric kart.
 
-- [Computer](../Kart#Computer) - Technical details about the brain of the vehicle.
-- [Brake](../Kart#Brake) - Technical details about the brakes.
-- [Motor](../Kart#Motor) - Technical details about the motor.
-- [Speed Sensor](../Kart#Speed-Sensor) - Technical details about the speed sensor.
-- [Steer](../Kart#Steer) - Technical details about the steering.
-- [Cameras](../Kart#Cameras) - Technical details about the triple-camera setup.
-- [Lidar](../Kart#Lidar) - Technical details about the lidar sensor.
-- [Stop Buttons](../Kart#Stop-Buttons) - Technical details about the emergency stop button.
+- [Computer](Kart#Computer) - Technical details about the brain of the vehicle.
+- [Brake](Kart#Brake) - Technical details about the brakes.
+- [Motor](Kart#Motor) - Technical details about the motor.
+- [Speed Sensor](Kart#Speed-Sensor) - Technical details about the speed sensor.
+- [Steer](Kart#Steer) - Technical details about the steering.
+- [Cameras](Kart#Cameras) - Technical details about the triple-camera setup.
+- [Lidar](Kart#Lidar) - Technical details about the lidar sensor.
+- [Stop Buttons](Kart#Stop-Buttons) - Technical details about the emergency stop button.
 
 ## Development
 
-- [Idea Box](../Idea-Box) - A collection of ideas and recommendations for the Self Driving Challenge of 2024.
+- [Idea Box](Idea-Box) - A collection of ideas and recommendations for the Self Driving Challenge of 2024.
 
 ---
 
