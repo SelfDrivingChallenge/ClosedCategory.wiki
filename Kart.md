@@ -221,7 +221,7 @@ Error indicates that the potentiometer has an abnormal value (0). If error is 1,
 
 | Brake Actuator                                  | Brake Disc                              | Brake Actuator Label                                  |
 | ----------------------------------------------- | --------------------------------------- | ----------------------------------------------------- |
-| ![Brake Actuator](.images/Brake-Actuator-3.jpg) | ![Brake Disc](.images/Brake-Disc-1.jpg) | ![Brake Actuator Label](.images/Brake-Actuator-2.jpg) |
+| ![Brake Actuator](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Brake-Actuator-3.jpg) | ![Brake Disc](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Brake-Disc-1.jpg) | ![Brake Actuator Label](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Brake-Actuator-2.jpg) |
 
 ## Specifications
 
@@ -282,7 +282,7 @@ USBCan[USB CAN-Adapter]
 
 | Logitech StreamCam              | Triple Camera Setup on Kart               |
 | ------------------------------- | ----------------------------------------- |
-| ![Camera](.images/Webcam-1.jpg) | ![Camera Setup](.images/Camera-Setup.jpg) |
+| ![Camera](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Webcam-1.jpg) | ![Camera Setup](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Camera-Setup.jpg) |
 
 ## Camera specifications
 
@@ -341,7 +341,7 @@ USBCan[USB CAN-Adapter]
 
 | Intel NUC (front)               | Intel NUC (back)                |
 | ------------------------------- | ------------------------------- |
-| ![Intel NUC](.images/NUC-2.jpg) | ![Intel NUC](.images/NUC-3.jpg) |
+| ![Intel NUC](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/NUC-2.jpg) | ![Intel NUC](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/NUC-3.jpg) |
 
 ## NUC specifications
 
@@ -371,7 +371,7 @@ USBCan[USB CAN-Adapter]
 
 RPLIDAR A1 is a low cost 360° 2D laser scanner (LIDAR) solution developed by SLAMTEC. The system can perform 360° scan within a range of 6 meter. The produced 2D point cloud data can be used in mapping, localization and object/environment modeling. RPLIDAR A1’s scanning frequency reached 5.5 hz when sampling 360 points each round. And it can be configured up to 10 hz maximum. RPLIDAR A1 is basically a laser triangulation measurement system.
 
-![LiDAR Visualisation](.images/LiDAR-4.jpg)
+![LiDAR Visualisation](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR-4.jpg)
 
 As you can see in the picture above, the LiDAR casts rays which bounce off objects in the environment. The LiDAR then measures the time it takes for the rays to bounce back to the LiDAR. This time is used to calculate the distance to the object. The LiDAR then repeats this process for every angle, and thus creates a 360° scan of the environment.
 
@@ -426,7 +426,7 @@ The datasheet of the RPLIDAR A1M8 contains an excellent introduction to the LiDA
 
 | LiDAR Module                       | LiDAR Module mounted on kart (side view)             | LiDAR Module mounted on kart (front view)            |
 | ---------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- |
-| ![LiDAR Module](.images/LiDAR.jpg) | ![LiDAR Module mounted on kart](.images/LiDAR-2.jpg) | ![LiDAR Module mounted on kart](.images/LiDAR-3.jpg) |
+| ![LiDAR Module](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR.jpg) | ![LiDAR Module mounted on kart](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR-2.jpg) | ![LiDAR Module mounted on kart](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/LiDAR-3.jpg) |
 
 ## LiDAR specifications
 
@@ -529,7 +529,7 @@ A list of properties of the motor setup can be found below.
 
 | Electric Motor                                  | Electric Motor Label                            | Electric Motor                                  |
 | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
-| ![Electric Motor](.images/Electric-Motor-4.jpg) | ![Electric Motor](.images/Electric-Motor-3.jpg) | ![Electric Motor](.images/Electric-Motor-2.jpg) |
+| ![Electric Motor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Electric-Motor-4.jpg) | ![Electric Motor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Electric-Motor-3.jpg) | ![Electric Motor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Electric-Motor-2.jpg) |
 
 ## Speed modi
 
@@ -730,7 +730,7 @@ The error boolean indicates that the ECU has entered the failsafe state. This ca
 
 | Servo Motor Controller/Driver                   | Servo Motor                                     | Steering Sensor                                 |
 | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
-| ![Steering Servo](.images/Steering-Servo-3.jpg) | ![Steering Servo](.images/Steering-Servo-4.jpg) | ![Steering Sensor](.images/Steering-Sensor.jpg) |
+| ![Steering Servo](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Steering-Servo-3.jpg) | ![Steering Servo](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Steering-Servo-4.jpg) | ![Steering Sensor](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Steering-Sensor.jpg) |
 
 ## Specifications
 
@@ -844,7 +844,7 @@ The 4 DIP-switches allow for a maximum of 16 different configurations. The first
 
 | Emergency Stop Button               |
 | ----------------------------------- |
-| ![Buttons](.images/Stop-Button.jpg) |
+| ![Buttons](https://raw.githubusercontent.com/SelfDrivingChallenge/ClosedCategory/refs/heads/media/Kart/.images/Stop-Button.jpg) |
 
 ## Camera specifications
 
