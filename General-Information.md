@@ -6,7 +6,9 @@
 
 The Self Driving Challenge is an ongoing yearly event since 2019, with the goal of gaining knowledge about complex in-car decision-making technology. Each year a goal for the challenge is set and competing student teams are tasked to develop software for their vehicle to best achieve this goal. Previous challenges included driving in a simulation environment and driving on a real race track.
 
-Previous challenges included driving a clean lap in a virtual environment (2021) and driving a clean lap around a race track using a supplied go-kart (2022 and 2023).
+Previous challenges included driving a clean lap in a virtual environment (2021), driving a clean lap around a race track using a supplied go-kart (2022 and 2023) and driving in realistic traffic scenario's (2024).
+
+# History
 
 ## Edition 2024
 
