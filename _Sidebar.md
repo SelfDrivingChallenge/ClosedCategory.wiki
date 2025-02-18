@@ -1,5 +1,9 @@
 ![SDC Logo](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/.images/Logo-1.5.1.png)
 
+**NOTE: This Wiki contains information for the Closed Category only!**
+
+---
+
 Follow the Self Driving Challenge on:
 
 - [selfdrivingchallenge.nl](https://www.selfdrivingchallenge.nl/)
