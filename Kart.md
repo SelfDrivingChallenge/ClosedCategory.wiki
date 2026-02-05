@@ -777,93 +777,78 @@ Below is a schematic overview of the steering servo and various detailed specifi
 
 ---
 
-# Emergency Stop
+# emergency stop
 
-For every kart, there is an emergency stop button pair. These devices allow the kart to be shut down remotely, should that be necessary. This is especially useful when the kart is not responding to control anymore or is about to collide with an obstacle.
+for every kart, there is a wireless emergency stop system. these devices allow the kart to be shut down remotely, should that be necessary. this is especially useful when the kart is not responding to control anymore or is about to collide with an obstacle.
 
-**⚠ Note: When the kart is driving autonomously, a dedicated watcher should be present and looking at the kart, to be able to shut it down in case of an emergency.**
+⚠ note: when the kart is driving autonomously, a dedicated watcher must always be present with the wireless emergency stop in hand.
 
-**⚠ Note: When someone is sitting on the kart, this person should have the stop button mounted in a reachable position at all times.**
+⚠ note: when someone is sitting on the kart, this person should also have access to an emergency stop.
 
-## Design
+## indus – wireless emergency stop system (tyro indus 1s + gemini 1s)
 
-The emergency button pair consists of two devices, a transmitter and a receiver. They are practically identical, but the transmitter has a big stop button and the receiver has an auxiliary connector to interface with the kart.
+the current emergency stop solution uses the tyro indus 1s wireless transmitter paired with the gemini 1s receiver. The transmitter is lightweight, portable and should always be within reach, allowing the kart to be stopped within seconds even when a wired stop is inaccessible.
 
-## Operation
+the indus 1s operates using a narrowband 868 mhz simplex communication protocol with a unique 64‑bit id safety code. the chance of interference is greatly reduced compared to the older version, and the system now achieves a range of up to 100-300 meters in open field.
 
-When both devices are turned on, the transmitter will send a signals to the receiver multiple times a second, which includes the state of the button. (pressed or not pressed) When the button is pressed, the receiver will know this and it will open a switch that shorts the auxiliary wires. This will cause the kart to shut down.
+## operation
 
-Should the receiver not receive any signals from the transmitter for more than the timeout period of 1 second, it will also shut down the kart. This is to prevent the kart from running indefinitely when the transmitter is not working properly, when it is out of range or when its battery is dead.
+when powered on, the indus 1s transmitter continuously sends coded safety messages to the gemini 1s receiver. as long as these messages arrive on time, the gemini's safety relays remain engaged.
 
-## Emergency braking
+the kart is shut down immediately when:
+- the emergency stop button is pressed
+- the transmitter moves out of range
+- the transmitter’s battery runs low
+- the transmitter is being charged (safety disabled during charging)
+- radio interference blocks correct messages
+- internal receiver faults are detected
 
-The braking system on the kart is powered separately from the powerline that is shut down when the stop button is pressed. The braking system will detect when the stop button was pressed and automatically fully engage the brakes.
+resetting the e‑stop requires turning the button clockwise.
 
-## Usage
+## fail‑safe behaviour
 
-Simply turn a paired transmitter and receiver on start their operation, lighting up blue. They will automatically try to connect with eachother. Once connected, the LEDs will turn green (if the button isn't pressed) or red (if the button was already pressed). You can rotate the stop-button to un-press it.
+the gemini 1s receiver contains two redundant safety relays with forced-guided contacts. it constantly verifies their proper operation. if one relay sticks or fails, the second relay is immediately disabled, forcing the kart into a safe stop state.
 
-When the the devices experience dropped connections, they may blink or stay orange.
+additionally, if communication with the transmitter stops for longer than the configured reaction time, the system automatically triggers an emergency stop.
 
-### LED Light overview
+## emergency braking
 
-| LED Light Color | Kart status       | Description                                                    |
-| --------------- | ----------------- | -------------------------------------------------------------- |
-| 🟦 Blue         | ⛔ Disabled       | No connection made yet, looking for paired device...           |
-| 🟩 Green        | ✅ Enabled        | Connected, button not pressed.                                 |
-| 🟥 Red          | ⛔ Disabled       | Connected, button pressed.                                     |
-| 🟧 Orange       | ❔ Time-dependent | No connection, the kart will disable after the timeout period. |
+the kart’s braking system uses a separate power supply. when the wireless e‑stop is triggered, driveline power is cut and the brake system automatically enters full extension fail‑safe mode. this ensures the kart comes to a complete stop even without software intervention.
 
-### Configuration DIP Switches
+## indus 1s transmitter specifications
 
-The inside of the transmitter and receiver are equipped with DIP switches. These switches can be used to configure the devices.
+- functions: 1 (emergency stop)
+- battery: 2350 mah li‑ion
+- protection: ip44
+- operating time: approx. 50 hours
+- charging time: about 5 hours
+- communication: simplex narrowband
+- frequency: 868 mhz
+- modulation: narrowband
+- reaction time: adjustable (0.5 / 1.0 / 1.5 / 2.0 sec)
+- dimensions: 120 × 60 × 30 mm
+- weight: 189 g
+- temperature range: −20°c to +60°c (no freezing)
+- certification: ce, red, emc, lvd, pl‑c
+- safety code: unique 64‑bit
 
-Using the DIP-switches, both the wireless channel (frequency) and ID can be configured. This allows multiple pairs of emergency stop buttons to be used in the same area without interference.
+## gemini 1s receiver specifications
 
-A transmitter and receiver can be paired by setting the same channel and ID on both devices. No more than one transmitter and one receiver should be paired to the same channel and ID.
+- redundant safety relays with forced-guided contacts
+- protection: ip65
+- power options: 10–30 vdc or 230 vac
+- max relay load: 4 a per relay
+- max switching voltage: 230 vac or 50 vdc
+- communication: simplex 868 mhz
+- dimensions: 160 × 150 × 60 mm
+- weight: 508 g
+- temperature range: −40°c to +85°c
+- reaction time: configurable (0.5 / 2.0 sec)
+- antenna: sma connector, extendable for optimal positioning
+- enclosure: dust and splash‑proof
 
-#### Possible configurations
+the gemini receiver is wired in series with the kart’s existing emergency stop circuitry. when the receiver relays drop out, the kart’s driveline power is cut instantly, and the brake system automatically engages.
 
-The 4 DIP-switches allow for a maximum of 16 different configurations. The first 2 switches are used to configure the channel, the last 2 switches are used to configure the ID.
+## usage
 
-| 1   | 2   | 3   | 4   | nRF Channel | ID  |
-| --- | --- | --- | --- | ----------- | --- |
-| 0   | 0   | 0   | 0   | 0           | 0   |
-| 0   | 0   | 0   | 1   | 0           | 1   |
-| 0   | 0   | 1   | 0   | 0           | 2   |
-| 0   | 0   | 1   | 1   | 0           | 3   |
-| 0   | 1   | 0   | 0   | 32          | 0   |
-| 0   | 1   | 0   | 1   | 32          | 1   |
-| 0   | 1   | 1   | 0   | 32          | 2   |
-| 0   | 1   | 1   | 1   | 32          | 3   |
-| 1   | 0   | 0   | 0   | 64          | 0   |
-| 1   | 0   | 0   | 1   | 64          | 1   |
-| 1   | 0   | 1   | 0   | 64          | 2   |
-| 1   | 0   | 1   | 1   | 64          | 3   |
-| 1   | 1   | 0   | 0   | 96          | 0   |
-| 1   | 1   | 0   | 1   | 96          | 1   |
-| 1   | 1   | 1   | 0   | 96          | 2   |
-| 1   | 1   | 1   | 1   | 96          | 3   |
-
-# Properties
-
-## Pictures
-
-| Emergency Stop Button                                                                                               |
-| ------------------------------------------------------------------------------------------------------------------- |
-| ![Buttons](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/Stop-Button.jpg) |
-
-## Camera specifications
-
-| Device              | Emergency Stop Button               |
-| ------------------- | ----------------------------------- |
-| Wireless operation  | nRF24L01+                           |
-| Processor           | Arduino Nano ATMEGA328P             |
-| Frequency band      | 2.4Ghz                              |
-| Channel options     | 4                                   |
-| ID options          | 4                                   |
-| Range               | 100+ meters in plain sight          |
-| Battery             | 1x 18650 3.7v 3200 mAh Lithium cell |
-| Charging connection | USB-C                               |
-| Charging time       | 2 hours                             |
-| Operating time      | 8+ hours                            |
+the transmitter can be clipped to a belt and is activated simply by turning it on. pressing the button activates the emergency stop; resetting requires a twist release. during charging, the transmitter is disabled for safety. the system supports one transmitter paired with one receiver for maximum safety.
