@@ -6,7 +6,7 @@ Below is a schematic overview of the three main actuators on the kart and the wa
 
 ```mermaid
 graph TD
-NUC{{Intel NUC}}
+NUC{{MSI Cubi NUC}}
 USBCan[USB CAN-Adapter]
 
     Cam1[Left Camera]
@@ -79,7 +79,7 @@ USBCan[USB CAN-Adapter]
 
 ## Kart Brain
 
-An Intel NUC is the brain of the kart. This computer, running Linux Ubuntu, is connected to the CAN-bus, LiDAR and camera's, and will be used to do all the realtime processing required to enable the kart to drive autonomously. See the '[Computer](Kart/Computer)' page for more information.
+An MSI Cubi NUC AI+ is the brain of the kart. This compact mini-PC, running Linux Ubuntu, is connected to the CAN-bus, LiDAR and camera's, and will be used to do all the realtime processing required to enable the kart to drive autonomously. Equipped with an Intel Core Ultra 7 258V processor, 32 GB RAM and a built-in NPU (48 TOPs). See the '[Computer](Kart/Computer)' page for more information.
 
 ## Actuators
 
@@ -160,7 +160,7 @@ The Brake ECU listens for input and sends feedback on the CAN-bus. The CAN-bus i
 
 ```mermaid
 graph TD
-NUC{{Intel NUC}}
+NUC{{MSI Cubi NUC}}
 USBCan[USB CAN-Adapter]
 
     CanAdapter[CAN-Bus]
@@ -246,7 +246,7 @@ The camera's are connected to the NUC with USB.
 
 ```mermaid
 graph TD
-NUC{{Intel NUC}}
+NUC{{MSI Cubi NUC}}
 USBCan[USB CAN-Adapter]
 
     Cam1[Left Camera]
@@ -303,11 +303,11 @@ USBCan[USB CAN-Adapter]
 
 # Computer
 
-The Intel NUC is the main computer of the kart. It is a small computer with a quite powerful CPU, which is used to run the software that controls the kart. The NUC is connected to all the sensors and actuators via the CAN-Bus and USB-ports, as seen in the diagram below.
+The MSI Cubi NUC AI+ 2MG-002EU is the main computer of the kart. It is a compact mini-PC powered by an Intel Core Ultra 7 258V processor with 8 cores (up to 4.80 GHz), which is used to run the software that controls the kart. With a built-in NPU capable of 48 TOPs. The NUC is connected to all the sensors and actuators via the CAN-Bus and USB-ports, as seen in the diagram below.
 
 ```mermaid
 graph TD
-NUC{{Intel NUC}}
+NUC{{MSI Cubi NUC}}
 USBCan[USB CAN-Adapter]
 
     Cam1[Left Camera]
@@ -341,34 +341,33 @@ USBCan[USB CAN-Adapter]
 
 ## Properties
 
-### Pictures
-
-| Intel NUC (front)                                                                                               | Intel NUC (back)                                                                                                |
-| --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| ![Intel NUC](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/NUC-2.jpg) | ![Intel NUC](https://raw.githubusercontent.com/wiki/SelfDrivingChallenge/ClosedCategory/Kart/.images/NUC-3.jpg) |
-
 ### NUC specifications
 
-| Brand                | Intel                                                       |
-| -------------------- | ----------------------------------------------------------- |
-| Model                | NUC11PABi5                                                  |
-| Processor            | Intel® Core™ i5-1135G7 Processor (8M Cache, up to 4.20 GHz) |
-| RAM                  | 16 GB                                                       |
-| Storage              | 512 GB (or similar)                                         |
-| Input voltage        | 19 V                                                        |
-| Thermal Design Power | 40 Watt                                                     |
+| Property             | Value                                                        |
+| -------------------- | ------------------------------------------------------------ |
+| Brand                | MSI                                                          |
+| Model                | Cubi NUC AI+ 2MG-002EU                                       |
+| Processor            | Intel Core Ultra 7 258V (8 cores, up to 4.80 GHz, Series 2)  |
+| RAM                  | 32 GB LPDDR5x-SDRAM (integrated)                             |
+| Storage              | 1 TB NVMe SSD (M.2 2280, TLC)                                |
+| Graphics             | Intel Arc Graphics 140V (integrated)                          |
+| NPU                  | Intel AI Boost (48 TOPs)                                      |
+| Operating System     | Linux Ubuntu                                                  |
+| Power Supply         | 120 W                                                         |
 
 ### NUC connections
 
-| Brand              | Intel           |
-| ------------------ | --------------- |
-| USB-A              | 3 (10GBps)      |
-| USB-C              | 2 (Thunderbolt) |
-| HDMI               | 1               |
-| DisplayPort        | 1 (mini)        |
-| RJ45 LAN           | 1               |
-| DC Port            | 1               |
-| 3.5mm Audio in/out | 1               |
+| Connection                   | Quantity / Info       |
+| ---------------------------- | --------------------- |
+| USB 3.1 Gen 2 Type A         | 2                     |
+| USB 2.0                      | 2                     |
+| Thunderbolt 4 (USB-C)        | 2                     |
+| HDMI 2.1                     | 1                     |
+| RJ45 LAN (2.5 Gbps)          | 1                     |
+| Combo headphone/mic (3.5 mm) | 1                     |
+| Wi-Fi 6E (Intel AX211)       | ✓                     |
+| Bluetooth 5.3                | ✓                     |
+| MicroSD card reader           | ✓                     |
 
 ---
 
@@ -384,7 +383,7 @@ The LiDAR is connected to the NUC with USB.
 
 ```mermaid
 graph TD
-NUC{{Intel NUC}}
+NUC{{MSI Cubi NUC}}
 USBCan[USB CAN-Adapter]
 
     Cam1[Left Camera]
@@ -467,7 +466,7 @@ The Motor ECU listens for input and sends feedback on the CAN-bus. The CAN-bus i
 
 ```mermaid
 graph TD
-NUC{{Intel NUC}}
+NUC{{MSI Cubi NUC}}
 USBCan[USB CAN-Adapter]
 
     CanAdapter[CAN-Bus]
@@ -542,8 +541,8 @@ A list of properties of the motor setup can be found below.
 
 The following speed modes are available:
 
-- Mode 1: Maximum approximately 5 km/h
-- Mode 2: Maximum approximately 15 km/h
+- Mode 1: Maximum approximately 10 km/h
+- Mode 2: Maximum approximately 20 km/h
 - Mode 3: Maximum approximately 30 km/h
 - Mode 4: Maximum approximately 60 km/h
 
@@ -569,7 +568,7 @@ The Speed Sensor ECU measures the interval between detected bolts, and based on 
 
 ```mermaid
 graph TD
-NUC{{Intel NUC}}
+NUC{{MSI Cubi NUC}}
 USBCan[USB CAN-Adapter]
 
     CanAdapter[CAN-Bus]
@@ -634,7 +633,7 @@ Furthermore, the steering shaft is connected to a steering sensor, which is conn
 
 ```mermaid
 graph TD
-NUC{{Intel NUC}}
+NUC{{MSI Cubi NUC}}
 USBCan[USB CAN-Adapter]
 
     CanAdapter[CAN-Bus]
